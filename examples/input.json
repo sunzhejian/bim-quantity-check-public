@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "item_id": "A",
+      "unit": "m",
+      "quantity": "12.5"
+    },
+    {
+      "item_id": "B",
+      "unit": "m3",
+      "quantity": "3.2"
+    }
+  ]
+}
